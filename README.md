@@ -42,4 +42,5 @@ If this policy changes, the updated version is published on this page with a new
 
 
 Questions about your data can be sent through the support page linked in the app listing.
-© 2026 RoadEye
+
+                                                © 2026 RoadEye
